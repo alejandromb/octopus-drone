@@ -1,0 +1,193 @@
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0603
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found C0402
+Add Component: Footprint Not Found SOD523
+Add Component: Footprint Not Found SOD523
+Add Component: Footprint Not Found SOD323
+Add Component: Footprint Not Found SOD523
+Add Component: Footprint Not Found SOD523
+Add Component: Footprint Not Found LED3010-S
+Add Component: Footprint Not Found LED3010-S
+Add Component: Footprint Not Found LED3010-S
+Add Component: Footprint Not Found LED3010-S
+Add Component: Footprint Not Found L0603
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found P_2X1
+Add Component: Footprint Not Found USB_5P_MICRO_F
+Add Component: Footprint Not Found FFC24-0P5
+Add Component: Footprint Not Found A2005HWV-S-XP-A
+Add Component: Footprint Not Found A2005HWV-S-XP-A
+Add Component: Footprint Not Found CON2X1_1P5_SMT_ZH-2A_DIP
+Add Component: Footprint Not Found CON2X1_1P5_SMT_ZH-2A_DIP
+Add Component: Footprint Not Found CON2X1_2P0_SMT_PH2A-S-A
+Add Component: Footprint Not Found CON2X1_1P5_SMT_ZH-2A_DIP
+Add Component: Footprint Not Found CON2X1_1P5_SMT_ZH-2A_DIP
+Add Component: Footprint Not Found A2005HWV-S-XP-A
+Add Component: Footprint Not Found A2005HWV-S-XP-A
+Add Component: Footprint Not Found SOT-23-3
+Add Component: Footprint Not Found SOT-23-3
+Add Component: Footprint Not Found SOT-23-3
+Add Component: Footprint Not Found SOT-23-3
+Add Component: Footprint Not Found SOT-23-3
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found R0402
+Add Component: Footprint Not Found SW4_3X3P5X1P1_SMT
+Add Component: Footprint Not Found SW4_3X3P5X1P1_SMT
+Add Component: Footprint Not Found SOT23-6
+Add Component: Footprint Not Found SOT23-5
+Add Component: Footprint Not Found QFN28_0P5_5
+Add Component: Footprint Not Found SOT23-5
+Add Component: Footprint Not Found DFN3030-8
+Add Component: Footprint Not Found ESP32-S2-WROVER
+Add Component: Footprint Not Found QFN24_0p5_4_A
+Add Component: Footprint Not Found SOT363
+Added Net: Name=ADC_BAT
+Added Net: Name=AGND
+Added Net: Name=AUX_SCL
+Added Net: Name=AUX_SDA
+Added Net: Name=BUZ_1
+Added Net: Name=BUZ_2
+Added Net: Name=CAM_HREF
+Added Net: Name=CAM_PCLK
+Added Net: Name=CAM_RESET
+Added Net: Name=CAM_VSYNC
+Added Net: Name=CAM_XCLK
+Added Net: Name=CAM_Y2
+Added Net: Name=CAM_Y3
+Added Net: Name=CAM_Y4
+Added Net: Name=CAM_Y5
+Added Net: Name=CAM_Y6
+Added Net: Name=CAM_Y7
+Added Net: Name=CAM_Y8
+Added Net: Name=CAM_Y9
+Added Net: Name=CP_DTR
+Added Net: Name=CP_RTS
+Added Net: Name=CP_RXD
+Added Net: Name=CP_TXD
+Added Net: Name=ESP_EN
+Added Net: Name=ESP_IO0
+Added Net: Name=EXT_IO1
+Added Net: Name=GND
+Added Net: Name=I2C0_SCL
+Added Net: Name=I2C0_SDA
+Added Net: Name=I2C1_SCL
+Added Net: Name=I2C1_SDA
+Added Net: Name=LED_BLE
+Added Net: Name=LED_GRN
+Added Net: Name=LED_RED
+Added Net: Name=MOT_1
+Added Net: Name=MOT_2
+Added Net: Name=MOT_3
+Added Net: Name=MOT_4
+Added Net: Name=MPU_INT
+Added Net: Name=NetC13_2
+Added Net: Name=NetC21_1
+Added Net: Name=NetC22_1
+Added Net: Name=NetD1_1
+Added Net: Name=NetD2_1
+Added Net: Name=NetD4_1
+Added Net: Name=NetD5_1
+Added Net: Name=NetD6_2
+Added Net: Name=NetD7_2
+Added Net: Name=NetD8_2
+Added Net: Name=NetD9_2
+Added Net: Name=NetJ1_2
+Added Net: Name=NetJ1_3
+Added Net: Name=NetJ2_8
+Added Net: Name=NetR1_1
+Added Net: Name=NetR3_1
+Added Net: Name=NetR7_1
+Added Net: Name=NetR8_2
+Added Net: Name=NetR34_2
+Added Net: Name=NetR35_1
+Added Net: Name=SPI_CLK
+Added Net: Name=SPI_CS0
+Added Net: Name=SPI_MISO
+Added Net: Name=SPI_MOSI
+Added Net: Name=USB_DM
+Added Net: Name=USB_DP
+Added Net: Name=VBAT
+Added Net: Name=VBUS
+Added Net: Name=VDD15
+Added Net: Name=VDD28
+Added Net: Name=VDD33_ESP
+Added Net: Name=VDD33
+Added Net: Name=VDD_CP
+Added Net: Name=VSYS
+Added Class: Name=SCH_ESP32-S2-Drone
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_3
+Added Rule: Name=Schematic Supply Nets_4
+Added Rule: Name=Schematic Supply Nets_5
+Added Rule: Name=Schematic Supply Nets_6
+Added Rule: Name=Schematic Supply Nets_7
+Added Rule: Name=Schematic Supply Nets_8
+Added Rule: Name=Schematic Supply Nets_9

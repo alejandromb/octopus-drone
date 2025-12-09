@@ -1,0 +1,19 @@
+\t (00:00:04) allegro_free_viewer 24.1 P001 (4234998) [9/4/2024] Windows SPB 64-bit Edition
+\t (00:00:04)     Journal start - Mon Dec  8 07:48:23 2025
+\t (00:00:04)         Host=HOME-PC User=aleja Pid=30972 CPUs=8
+\t (00:00:04) CmdLine= C:\Cadence\SPB_24.1\tools\bin\allegro_free_viewer.exe
+\t (00:00:04) 
+\t (00:00:07) Starting new design...
+\i (00:00:07) trapsize 1571
+\i (00:00:07) trapsize 1589
+\i (00:00:07) updateport PropPane
+\i (00:00:07) updateport VisibilityPane
+\i (00:00:08) ucpedit 
+\i (00:00:08) updateport VisibilityPane
+\i (00:00:25) open 
+\i (00:00:32) fillin "menu_cancel"
+\i (00:00:32) updateport VisibilityPane
+\i (00:00:32) ucpedit 
+\i (00:00:32) updateport VisibilityPane
+\i (00:00:33) exit 
+\t (00:00:33)     Journal end - Mon Dec  8 07:48:52 2025
